@@ -19,9 +19,7 @@ Atualmente focado em desenvolvimento de APIs REST com C# e .NET, banco de dados 
 - ASP.NET Core Web API
 - MySQL / PostgreSQL / Supabase
 - Git e GitHub
-- JavaScript
-- TypeScript
-- React.js
+- Docker
 
 🎯 Objetivo:
 Desenvolver soluções escaláveis e participar de projetos que gerem impacto real para usuários e empresas.
@@ -62,7 +60,6 @@ C# • ASP.NET Core • Entity Framework • MySQL • HTML • CSS • JavaScri
 - JWT Authentication
 - Arquitetura em Camadas
 - Clean Architecture
-- React.js
 - Deploy em Nuvem
 
 ---
