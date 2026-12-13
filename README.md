@@ -16,9 +16,9 @@ Atualmente focado em desenvolvimento de APIs REST com C# e .NET, banco de dados 
 - C#
 - .NET
 - Entity Framework Core
+- xUnit
 - ASP.NET Core Web API
 - MySQL / PostgreSQL / Supabase
-- Git e GitHub
 - Docker
 
 🎯 Objetivo:
@@ -42,15 +42,18 @@ Desenvolver soluções escaláveis e participar de projetos que gerem impacto re
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+### DevOps
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 ### Ferramentas
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 ---
 
 **Stack:**
-C# • ASP.NET Core • Entity Framework • MySQL • HTML • CSS • JavaScript • Git
+C# • ASP.NET Core • Entity Framework • PostgreSQL • HTML • CSS • JavaScript • Git e GitHub
 
 ---
 
@@ -60,7 +63,9 @@ C# • ASP.NET Core • Entity Framework • MySQL • HTML • CSS • JavaScri
 - JWT Authentication
 - Arquitetura em Camadas
 - Clean Architecture
+- Testes de integração
 - Deploy em Nuvem
+- LLM Local
 
 ---
 
@@ -79,4 +84,3 @@ C# • ASP.NET Core • Entity Framework • MySQL • HTML • CSS • JavaScri
 
 - LinkedIn: https://www.linkedin.com/in/giovane-stopa-cordeiro/
 - Email: giovanestopacordeirodev@gmail.com
-- GitHub: https://github.com/GiovaneStopaCordeiroDev
